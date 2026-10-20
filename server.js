@@ -42,13 +42,12 @@ const tasks = []; // ändra inte namnet på denna variabel
 
 /* ** Uppgift 3:
  * Skapa en POST-route till endpointen tasks som lägger till nya uppgifter.
- * En task ska ha ett unikt numeriskt ID (formatet XXX), en titel från användaren och status om den är klar eller inte.
- * Ny task ska lagras i arrayen och svaret ska bestå av nyligen skapad task.
+ * En uppgift (task) ska ha ett unikt numeriskt ID (formatet XXX, se hjälpfunktionen nextId()), titel och förfallodatum (dueDate) från användaren, samt status om den är klar eller inte. Ny task ska lagras i arrayen och svaret ska bestå av nyligen skapad task.
  * Skriv din kod här nedanför: ** */
 
 /* ** Uppgift 4:
  * Skapa en GET-route till endpointen tasks som skickar tillbaka *en* task.
  * Id för önskad task ska tas emot i en url-parameter
- * Servern ska svara med den task som hittas
+ * Servern ska svara med den task som hittas eller 404 om ingen task med det id:t finns.
  * 
  Skriv din kod här nedanför: ** */
