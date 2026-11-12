@@ -31,23 +31,31 @@ const tasks = []; // ändra inte namnet på denna variabel
 /* ** Uppgift 1:
  * Importera express-modulen, skapa och starta servern.
  * Servern ska köras på porten lagrad i den *befintliga* variabeln PORT
- *
+ * Konfigurera servern så att den kan ta emot data i JSON-format.
  * Skriv din kod här nedanför: ** */
 
 /* ** Uppgift 2:
- * Skapa en GET-route till endpointen tasks.
+ * Skapa endpointen GET /tasks.
  * Svaret ska bestå av hela tasks-arrayen, dvs. *alla* tasks.
  *
  * Skriv din kod här nedanför: ** */
 
 /* ** Uppgift 3:
- * Skapa en POST-route till endpointen tasks som lägger till nya uppgifter.
- * En uppgift (task) ska ha ett unikt numeriskt ID (formatet XXX, se hjälpfunktionen nextId()), titel och förfallodatum (dueDate) från användaren, samt status om den är klar eller inte. Ny task ska lagras i arrayen och svaret ska bestå av nyligen skapad task.
+ * Skapa endpointen POST /tasks. Den ska simulera att en ny uppgift (task) skapas,
+ * genom att lägga till den i tasks-arrayen.
+ * En task ska ha:
+ *  - id: unikt, genereras med hjälpfunktionen nextId()
+ *  - title: skickas av användaren, obligatorisk
+ *  - dueDate: skickas av användaren
+ *  - done: om uppgiften är klar eller inte (en nyskapad uppgift är inte klar)
+ * Om indata är ofullständig (t.ex. title saknas) ska servern svara med en lämplig felkod.
+ * Annars ska servern svara med den skapade uppgiften och en statuskod som visar att något har skapats.
+ *
  * Skriv din kod här nedanför: ** */
 
 /* ** Uppgift 4:
- * Skapa en GET-route till endpointen tasks som skickar tillbaka *en* task.
- * Id för önskad task ska tas emot i en url-parameter
- * Servern ska svara med den task som hittas eller 404 om ingen task med det id:t finns.
- * 
- Skriv din kod här nedanför: ** */
+ * Skapa en GET-endpoint för att hämta *en* task.
+ * Id för önskad task ska tas emot som en url-parameter.
+ * Servern ska svara med den task som hittas, eller med en lämplig felkod om ingen task med det id:t finns.
+ *
+ * Skriv din kod här nedanför: ** */
