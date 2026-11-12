@@ -180,6 +180,13 @@ test('Uppgift 4) GET /tasks/:id', async () => {
     { detail: false }
   );
 
+  friendly(
+    'GET /tasks/:id ska svara med statuskod 200 när en task hittas.',
+    () => {
+      expect(getRes.status).toBe(200);
+    }
+  );
+
   const notFoundRes = await agent.get(`/tasks/does-not-exist-${Date.now()}`);
   friendly(
     'GET /tasks/:id med ett id som inte finns ska ge 404, inte en vanlig 200:a.',
